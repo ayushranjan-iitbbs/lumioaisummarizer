@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 📝 AI Meeting Summarizer  
 
-## Getting Started
+An AI-powered meeting transcription and summarization web app built with **Next.js**, **OpenAI Whisper**, and **LLMs**.  
+Upload your meeting audio, get instant transcripts, and generate concise summaries that save you time.  
 
-First, run the development server:
+🚀 Built with ❤️ by **Ayush Ranjan**  
 
+---
+
+## ✨ Features  
+- 🎤 **Speech-to-Text**: Transcribe meeting recordings using OpenAI Whisper (`whisper-1`).  
+- 📄 **Smart Summarization**: Generate concise summaries from transcripts.  
+- 📤 **File Upload Support**: Upload audio files (MP3, WAV, etc.) for transcription.  
+- 🎨 **Modern UI**: Clean and responsive frontend built with **Next.js**.  
+- 🌗 **Dark/Light Mode**: Automatically detects system theme + manual toggle.  
+
+---
+
+## 🛠️ Tech Stack  
+- **Frontend**: Next.js 14 (App Router), Tailwind CSS  
+- **Backend**: Next.js API Routes  
+- **AI Models**:  
+  - OpenAI Whisper (`whisper-1`) → for transcription  
+  - Groq / OpenAI Chat Models → for summarization  
+- **Deployment**: Vercel / Netlify  
+
+---
+
+## ⚙️ Installation & Setup  
+
+### 1️⃣ Clone the Repository  
 ```bash
-npm run dev
+git clone https://github.com/your-username/ai-meeting-summarizer.git
+cd ai-meeting-summarizer
+
+npm install
 # or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+yarn install
